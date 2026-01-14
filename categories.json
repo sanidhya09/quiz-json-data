@@ -1,0 +1,21 @@
+{
+  "status": 1,
+  "data": [
+    {
+      "id": 1,
+      "name": "animals"
+    },
+    {
+      "id": 2,
+      "name": "colors"
+    },
+    {
+      "id": 3,
+      "name": "fruits"
+    },
+    {
+      "id": 4,
+      "name": "vehicles"
+    }
+  ]
+}
