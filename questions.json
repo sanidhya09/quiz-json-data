@@ -1,0 +1,344 @@
+{
+  "status": 1,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Animals",
+      "questions": [
+        {
+          "question": "Which animal says Meow?",
+          "options": [
+            "Dog",
+            "Cat",
+            "Cow",
+            "Lion"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which animal can Bark?",
+          "options": [
+            "Cat",
+            "Dog",
+            "Sheep",
+            "Cow"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which animal gives us milk?",
+          "options": [
+            "Lion",
+            "Cow",
+            "Tiger",
+            "Dog"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which animal is the King of the Jungle?",
+          "options": [
+            "Elephant",
+            "Dog",
+            "Lion",
+            "Cat"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which animal has a long trunk?",
+          "options": [
+            "Dog",
+            "Elephant",
+            "Cat",
+            "Lion"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which animal lives in water?",
+          "options": [
+            "Fish",
+            "Dog",
+            "Cow",
+            "Horse"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which animal jumps very high?",
+          "options": [
+            "Cat",
+            "Dog",
+            "Frog",
+            "Cow"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which animal has stripes?",
+          "options": [
+            "Lion",
+            "Elephant",
+            "Zebra",
+            "Cow"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which animal eats grass?",
+          "options": [
+            "Tiger",
+            "Lion",
+            "Cow",
+            "Cat"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which animal can fly?",
+          "options": [
+            "Dog",
+            "Bird",
+            "Cow",
+            "Elephant"
+          ],
+          "answerIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Colors",
+      "questions": [
+        {
+          "question": "Which color is Banana?",
+          "options": [
+            "Red",
+            "Blue",
+            "Yellow",
+            "Green"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which color is Apple?",
+          "options": [
+            "Red",
+            "Black",
+            "Pink",
+            "Blue"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which color is Grass?",
+          "options": [
+            "Yellow",
+            "Green",
+            "Orange",
+            "Purple"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which color is the Sky?",
+          "options": [
+            "Red",
+            "Blue",
+            "Brown",
+            "Black"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which color is Sun?",
+          "options": [
+            "Yellow",
+            "Blue",
+            "Green",
+            "Black"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which color is Leaf?",
+          "options": [
+            "Red",
+            "White",
+            "Green",
+            "Purple"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which color is Milk?",
+          "options": [
+            "White",
+            "Yellow",
+            "Brown",
+            "Red"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which color is Strawberry?",
+          "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "Black"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which color is Orange fruit?",
+          "options": [
+            "Orange",
+            "Pink",
+            "Blue",
+            "Brown"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which color is Coal?",
+          "options": [
+            "White",
+            "Yellow",
+            "Black",
+            "Green"
+          ],
+          "answerIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Fruits",
+      "questions": [
+        {
+          "question": "Which fruit is red?",
+          "options": [
+            "Banana",
+            "Apple",
+            "Grapes",
+            "Orange"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which fruit is yellow?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Cherry",
+            "Grapes"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which fruit is round?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Carrot",
+            "Cucumber"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which fruit is long?",
+          "options": [
+            "Apple",
+            "Orange",
+            "Banana",
+            "Grapes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which fruit is green?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Strawberry",
+            "Mango"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "question": "Which fruit has many small seeds outside?",
+          "options": [
+            "Apple",
+            "Strawberry",
+            "Banana",
+            "Orange"
+          ],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which fruit is called the King of Fruits?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Mango",
+            "Grapes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which fruit is orange in color?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Orange",
+            "Grapes"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which fruit is sweet and juicy?",
+          "options": [
+            "Apple",
+            "Lemon",
+            "Grapes",
+            "Chilli"
+          ],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which fruit helps keep the doctor away?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Mango",
+            "Orange"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },{
+      "id": 4,
+      "name": "Vehicles",
+      "questions": [
+        {
+          "question": "Which vehicle flies in the sky?",
+          "options": ["Car", "Bus", "Aeroplane", "Bicycle"],
+          "answerIndex": 2
+        },
+        {
+          "question": "Which vehicle runs on tracks?",
+          "options": ["Car", "Train", "Bike", "Bus"],
+          "answerIndex": 1
+        },
+        {
+          "question": "Which vehicle has two wheels?",
+          "options": ["Car", "Bus", "Bike", "Truck"],
+          "answerIndex": 2
+        }
+      ]
+    }
+
+  ]
+}
